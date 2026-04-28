@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Button text="右へ移動" name="button-right" style="background-color: rgb(255, 87, 87);"/>
+    <ui:Button text="左へ移動" name="button-left" style="background-color: rgb(92, 165, 255); font-size: 14px;"/>
+</ui:UXML>
